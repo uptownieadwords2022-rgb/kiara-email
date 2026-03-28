@@ -90,8 +90,8 @@
 
         <!-- ===== HERO IMAGE ===== -->
         <tr>
-          <td align="center" style="padding: 0;">
-            <a href="https://uptownie.com/collections/dresses" target="_blank">
+          <td align="center" style="padding: 0; font-size:0; line-height:0;">
+            <a href="https://uptownie.com/collections/dresses" target="_blank" style="display:block; font-size:0; line-height:0;">
               <img
                 class="hero-img"
                 src="https://cdn.shopify.com/s/files/1/1780/3381/files/Copy_of_kiara_advani_new_dress_celeb_video_with_default_image_1080_x_1080_px.png?v=1774614359"
@@ -168,17 +168,24 @@
           </td>
         </tr>
 
-        <!-- ===== CTA BUTTON ===== -->
+        <!-- ===== CTA BUTTON (bulletproof) ===== -->
         <tr>
           <td align="center" style="padding: 0 48px 48px;">
-            <a
-              href="https://uptownie.com/collections/dresses"
-              target="_blank"
-              class="cta-btn"
-              style="display:inline-block; background-color:#1a1a1a; color:#ffffff; font-family:'Helvetica Neue', Helvetica, Arial, sans-serif; font-size:14px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; text-decoration:none; padding:18px 48px; border-radius:2px;"
-            >
-              Shop the Look Now
-            </a>
+            <!-- Bulletproof button: full cell is tappable on all mobile clients -->
+            <table role="presentation" cellpadding="0" cellspacing="0" align="center" style="border-collapse:separate;">
+              <tr>
+                <td align="center" bgcolor="#1a1a1a" style="border-radius:2px; mso-padding-alt:18px 48px; background-color:#1a1a1a;">
+                  <a
+                    href="https://uptownie.com/collections/dresses"
+                    target="_blank"
+                    class="cta-btn"
+                    style="display:inline-block; background-color:#1a1a1a; color:#ffffff !important; font-family:'Helvetica Neue', Helvetica, Arial, sans-serif; font-size:14px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; text-decoration:none !important; padding:18px 48px; border-radius:2px; -webkit-text-size-adjust:none; cursor:pointer;"
+                  >
+                    Shop the Look Now
+                  </a>
+                </td>
+              </tr>
+            </table>
             <p style="margin:16px 0 0; font-family:'Helvetica Neue', Helvetica, Arial, sans-serif; font-size:12px; color:#999999; letter-spacing:0.5px;">
               Limited stock — don't miss it again.
             </p>
@@ -213,14 +220,14 @@
             </p>
             <table role="presentation" cellpadding="0" cellspacing="0" align="center">
               <tr>
-                <td style="padding: 0 8px;">
-                  <a href="https://www.instagram.com/uptownie.in/" target="_blank" style="font-family:'Helvetica Neue', Helvetica, Arial, sans-serif; font-size:12px; font-weight:600; letter-spacing:1.5px; text-transform:uppercase; color:#1a1a1a; text-decoration:none;">
+                <td style="padding: 10px 16px;">
+                  <a href="https://www.instagram.com/uptownie.in/" target="_blank" style="display:inline-block; font-family:'Helvetica Neue', Helvetica, Arial, sans-serif; font-size:13px; font-weight:600; letter-spacing:1.5px; text-transform:uppercase; color:#1a1a1a !important; text-decoration:none !important; cursor:pointer; -webkit-text-size-adjust:none;">
                     Instagram
                   </a>
                 </td>
-                <td style="padding: 0 8px; color:#cccccc;">|</td>
-                <td style="padding: 0 8px;">
-                  <a href="https://uptownie.com/collections/dresses" target="_blank" style="font-family:'Helvetica Neue', Helvetica, Arial, sans-serif; font-size:12px; font-weight:600; letter-spacing:1.5px; text-transform:uppercase; color:#1a1a1a; text-decoration:none;">
+                <td style="color:#cccccc; padding: 10px 0;">|</td>
+                <td style="padding: 10px 16px;">
+                  <a href="https://uptownie.com/collections/dresses" target="_blank" style="display:inline-block; font-family:'Helvetica Neue', Helvetica, Arial, sans-serif; font-size:13px; font-weight:600; letter-spacing:1.5px; text-transform:uppercase; color:#1a1a1a !important; text-decoration:none !important; cursor:pointer; -webkit-text-size-adjust:none;">
                     Shop All Dresses
                   </a>
                 </td>
@@ -239,9 +246,9 @@
               You're receiving this because you showed interest in a product on Uptownie.
             </p>
             <p style="margin:0; font-family:'Helvetica Neue', Helvetica, Arial, sans-serif; font-size:12px; color:#aaaaaa;">
-              <a href="#" style="color:#8b6f47; text-decoration:underline;">Unsubscribe</a>
+              <a href="#" style="display:inline-block; padding:6px 4px; color:#8b6f47 !important; text-decoration:underline; cursor:pointer;">Unsubscribe</a>
               &nbsp;|&nbsp;
-              <a href="https://uptownie.com" style="color:#8b6f47; text-decoration:underline;">Visit our store</a>
+              <a href="https://uptownie.com" target="_blank" style="display:inline-block; padding:6px 4px; color:#8b6f47 !important; text-decoration:underline; cursor:pointer;">Visit our store</a>
             </p>
           </td>
         </tr>
